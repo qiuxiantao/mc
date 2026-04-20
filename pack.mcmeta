@@ -1,0 +1,9 @@
+{
+  "pack": {
+    "pack_format": 47,     
+    "description": "The world is better; Made by tao_tian(由滔天到处跑兼容适配;添加内容：;更好的连接透明玻璃Clean_Connected_Glass;草Os' Colorful Grasses Mix;更好的农作物3dcrops-3d;花草梯子floweryladder;行星planet;树苗Tree Saplings;3D发光浆果cave-vines;3D竹笋3d-bamboo-shoots;更优秀的灯笼Better Lanterns)",
+    "supported_formats": [47, 64],
+    "min_format": [47, 0],
+     "max_format": [100, 0]    
+  }
+}
